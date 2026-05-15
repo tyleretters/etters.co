@@ -1,0 +1,20 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "etters-co",
+  "main": "worker/index.js",
+  "compatibility_date": "2026-05-14",
+  "observability": {
+    "enabled": true
+  },
+  "workers_dev": true,
+  "routes": [
+    {
+      "pattern": "etters.co/*",
+      "zone_name": "etters.co"
+    },
+    {
+      "pattern": "www.etters.co/*",
+      "zone_name": "etters.co"
+    }
+  ]
+}
